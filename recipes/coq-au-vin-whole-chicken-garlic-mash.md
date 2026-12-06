@@ -18,7 +18,6 @@ shop:
   - { item: Whole chicken, qty: 1, unit: each, section: meat }
   - { item: Bacon, qty: 6, unit: oz, section: meat }
   - { item: Pearl onions, qty: 12, unit: oz, section: produce }
-  - { item: Cremini mushrooms, qty: 4, unit: oz, section: produce }
   - { item: Carrots, qty: 3, unit: each, section: produce }
   - { item: Yellow onion, qty: 1, unit: each, section: produce }
   - { item: Garlic, qty: 18, unit: clove, section: produce }
@@ -53,7 +52,6 @@ shop:
 - 2 cups chicken stock, plus more for topping up
 - 8 thyme sprigs and 2 bay leaves
 - 12 oz pearl onions (frozen is fine, thawed and patted dry)
-- 4 oz cremini mushrooms, quartered
 - 4 tbsp butter, divided
 - Red wine vinegar and chopped parsley, to finish
 
@@ -75,9 +73,9 @@ shop:
 6. **Deglaze.** Pour in the wine, scrape the pot clean and simmer 5 minutes. Add the stock, thyme, bay leaves and bacon.
 7. **Braise the dark meat.** Nestle in the thighs, drumsticks and wings skin-side up, with the liquid about two-thirds of the way up. Cover and braise in the oven 45 minutes.
 8. **Add the breasts.** Add the breast pieces skin-side up, cover and braise 30–35 minutes more, until the breasts reach 160°F and the leg meat is tender.
-9. **Brown the garnish.** Meanwhile, brown the pearl onions and mushrooms in 1 tbsp butter over medium-high, 8–10 minutes, until deep golden.
+9. **Brown the onions.** Meanwhile, brown the pearl onions in 1 tbsp butter over medium-high, 8–10 minutes, until deep golden.
 10. **Make the mash.** Start the potatoes and garlic in cold, well-salted water, bring to a boil and simmer 20–25 minutes, until they fall apart. Drain, let steam dry 2 minutes, then mash with the garlic, 5 tbsp butter, warm milk and 2 tsp salt. Season boldly.
-11. **Finish the sauce.** Move the chicken to a platter and tent with foil. Tilt the pot and skim off as much fat as you can. For a silkier sauce, strain it, pressing on the vegetables, and return the bacon and carrots. Boil over medium-high 8–12 minutes, until it lightly coats a spoon; keep it looser than gravy so it pools over the mash. Off the heat, swirl in the last 3 tbsp butter and fold in the garnish. Taste and adjust with salt, pepper and a splash of vinegar.
+11. **Finish the sauce.** Move the chicken to a platter and tent with foil. Tilt the pot and skim off as much fat as you can. For a silkier sauce, strain it, pressing on the vegetables, and return the bacon and carrots. Boil over medium-high 8–12 minutes, until it lightly coats a spoon; keep it looser than gravy so it pools over the mash. Off the heat, swirl in the last 3 tbsp butter and fold in the pearl onions. Taste and adjust with salt, pepper and a splash of vinegar.
 12. **Serve.** Spoon mash onto plates, add chicken, ladle over plenty of sauce and finish with parsley.
 
 ## Notes
